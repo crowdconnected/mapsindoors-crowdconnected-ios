@@ -13,7 +13,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/MapsPeople/mapsindoors-core-ios.git", .upToNextMajor(from: "4.24.2")),
-        .package(url: "https://github.com/crowdconnected/crowdconnected-sdk-swift-spm.git", .upToNextMajor(from: "3.3.0")),
+        .package(url: "https://github.com/crowdconnected/crowdconnected-sdk-swift-spm.git", .upToNextMajor(from: "3.3.1")),
     ],
     targets: [
         .target(

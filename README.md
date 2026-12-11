@@ -15,7 +15,7 @@ This Swift Package enables the integration of CrowdConnected's Indoor Positionin
 * iOS 16.0 or later
 * Xcode 26.3 or later (required by the CrowdConnected SDK 3.x binaries)
 * MapsIndoors iOS SDK 4.24.2 or later (using either [Mapbox Maps](https://github.com/MapsPeople/mapsindoors-mapbox-ios) or [Google Maps](https://github.com/MapsPeople/mapsindoors-googlemaps-ios))
-* CrowdConnected iOS SDK 3.3.0 or later, from [crowdconnected-sdk-swift-spm](https://github.com/crowdconnected/crowdconnected-sdk-swift-spm) (added automatically by Swift Package Manager)
+* CrowdConnected iOS SDK 3.3.1 or later, from [crowdconnected-sdk-swift-spm](https://github.com/crowdconnected/crowdconnected-sdk-swift-spm) (added automatically by Swift Package Manager)
 * A MapsIndoors API key
 * A CrowdConnected app key, client ID and client secret
 
